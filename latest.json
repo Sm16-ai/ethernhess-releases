@@ -1,7 +1,7 @@
 {
-  "notes": "EthernHess v3.0 — Moteur reseau nouvelle generation (HTTP/3 QUIC, BBR/BDP, DoH, Happy Eyeballs IPv6, Double-Buffering disque, Upload Multi-Part), MAJ silencieuse fiable, tunnel HTTPS Multi-Launchers (Epic Games) et banc de nuages cascade Vague.",
-  "sha256": "5854e24eaa3fb8b5d3a8a673b12c5c931b9a8d5e48231ebe1ad8e4c072b2e40f",
-  "signature": "sDLXKJ0I6pUrSVwxsbFiu6q2qtKMBz5PTTYPMsEBXZsQqJ3e3xyKpQW8FSy3YoB2fIjJ996tXAsxFrp6+yLkBw==",
-  "url": "https://github.com/Sm16-ai/ethernhess-releases/releases/download/v3.0/EthernHess-Setup.exe",
-  "version": "3.0"
+  "notes": "EthernHess v3.1 — Proxy natif Epic Games Launcher v2 (app-settings.json atomique + anti-crash), levee du plafond 8 workers sur serveurs brides par connexion (jusqu'a 24 workers) et Speedtest stabilise sur plateau hors phase de chauffe.",
+  "sha256": "ce134c95373325fa243477f1886084bf591199ba2e69b5c5c6c75a343d6a51e4",
+  "signature": "BhdTykfLVAeaV/pGOMEJG9S3IiPhWbyB7HXYUaMMdwNXIL6wIxzzA1i4V6OCzkJl/lvMBjoqwK24dqqysGgoCA==",
+  "url": "https://github.com/Sm16-ai/ethernhess-releases/releases/download/v3.1/EthernHess-Setup.exe",
+  "version": "3.1.0"
 }
