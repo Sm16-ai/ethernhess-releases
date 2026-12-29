@@ -1,7 +1,7 @@
 {
-  "version": "2.9",
-  "url": "https://github.com/Sm16-ai/ethernhess-releases/releases/download/v2.9/EthernHess-Setup.exe",
-  "sha256": "1c2d8d7491d20afc21a06f0e447c221034fb167cf8c6a517d491b06f06024331",
-  "signature": "iFtd7vu6GvwRE+2LmRupvaVvL5biBzjR+lRnHOMG7MlJ1pT5w3zRwaW5XaEjmu2gccaQx9fvDeun7IqmBMDDCA==",
-  "notes": "EthernHess v2.9 — Cascade Vague corrigee, Statistiques peaufinees, detection materielle + renommage, signature Ed25519, accueil 30 s et Multi-Launchers."
+  "notes": "EthernHess v3.0 — Moteur reseau nouvelle generation (HTTP/3 QUIC, BBR/BDP, DoH, Happy Eyeballs IPv6, Double-Buffering disque, Upload Multi-Part), MAJ silencieuse fiable, tunnel HTTPS Multi-Launchers (Epic Games) et banc de nuages cascade Vague.",
+  "sha256": "5854e24eaa3fb8b5d3a8a673b12c5c931b9a8d5e48231ebe1ad8e4c072b2e40f",
+  "signature": "sDLXKJ0I6pUrSVwxsbFiu6q2qtKMBz5PTTYPMsEBXZsQqJ3e3xyKpQW8FSy3YoB2fIjJ996tXAsxFrp6+yLkBw==",
+  "url": "https://github.com/Sm16-ai/ethernhess-releases/releases/download/v3.0/EthernHess-Setup.exe",
+  "version": "3.0"
 }
