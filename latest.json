@@ -1,5 +1,7 @@
 {
   "version": "2.9",
   "url": "https://github.com/Sm16-ai/ethernhess-releases/releases/download/v2.9/EthernHess-Setup.exe",
-  "notes": "Vrai enso sumi-e, arcs calligraphiques, environnement réactif phase 1 et vérif de MAJ auto."
+  "sha256": "1c2d8d7491d20afc21a06f0e447c221034fb167cf8c6a517d491b06f06024331",
+  "signature": "iFtd7vu6GvwRE+2LmRupvaVvL5biBzjR+lRnHOMG7MlJ1pT5w3zRwaW5XaEjmu2gccaQx9fvDeun7IqmBMDDCA==",
+  "notes": "EthernHess v2.9 — Cascade Vague corrigee, Statistiques peaufinees, detection materielle + renommage, signature Ed25519, accueil 30 s et Multi-Launchers."
 }
