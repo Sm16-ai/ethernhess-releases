@@ -1,7 +1,7 @@
 {
-  "notes": "EthernHess v3.2 — Speedtest exact par conservation d'octets + fenetre glissante 1,2 s, boucle chaude DoH/EdgeStriping/HTTP3, ordonnanceur ECT sur tunnel HTTPS, Metalink .meta4, upload Multi-Part reprenable, extraction multi-thread haute vitesse, clic droit extension et telemetrie moteur.",
-  "sha256": "ddb599257f280982e70029bd40431c6c8501d952d6fc63f2f19fde620a06926f",
-  "signature": "P0MIow+kViqggXJLHuSrok+T80UBBl0GLegCeilNt6COWJIihrzOjlEe7Y1kaDi2K46ZDPZ3njzcDX44C88UCw==",
-  "url": "https://github.com/Sm16-ai/ethernhess-releases/releases/download/v3.2/EthernHess-Setup.exe",
-  "version": "3.2.0"
+  "notes": "EthernHess v3.3 - Stabilisation definitive du Speedtest (flux continus 500 Mo, fenetre glissante exacte 1,5 s a 100 ms, CV pct), pool persistant HTTP/1.1 et HTTP/2 Keep-Alive, streaming HTTP/3 QUIC sans buffering RAM, recyclage zero-copy BufferPool, Blackhole Guard 15 s, SHA-256 On-the-Fly, relais LANCache streaming Zero-Buffer + cache DNS TTL et CLI benchmark ethernhess-bench.",
+  "sha256": "11b070fab656c8103787d37d0d06427c69beed9e29ffac6f956f364be8c84ac3",
+  "signature": "JdKbEhfKP0l2nQoQKaOBNTd9msvR2P7mz/+qmOrXCRuXKWWXVsi+P5Lt1m1ZNmlGOgzijVTQsfkJUKKeZWwyAg==",
+  "url": "https://github.com/Sm16-ai/ethernhess-releases/releases/download/v3.3/EthernHess-Setup.exe",
+  "version": "3.3.0"
 }
