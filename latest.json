@@ -1,7 +1,7 @@
 {
-  "notes": "EthernHess v3.3 - Stabilisation definitive du Speedtest (flux continus 500 Mo, fenetre glissante exacte 1,5 s a 100 ms, CV pct), pool persistant HTTP/1.1 et HTTP/2 Keep-Alive, streaming HTTP/3 QUIC sans buffering RAM, recyclage zero-copy BufferPool, Blackhole Guard 15 s, SHA-256 On-the-Fly, relais LANCache streaming Zero-Buffer + cache DNS TTL et CLI benchmark ethernhess-bench.",
-  "sha256": "11b070fab656c8103787d37d0d06427c69beed9e29ffac6f956f364be8c84ac3",
-  "signature": "JdKbEhfKP0l2nQoQKaOBNTd9msvR2P7mz/+qmOrXCRuXKWWXVsi+P5Lt1m1ZNmlGOgzijVTQsfkJUKKeZWwyAg==",
-  "url": "https://github.com/Sm16-ai/ethernhess-releases/releases/download/v3.3/EthernHess-Setup.exe",
-  "version": "3.3.0"
+  "notes": "EthernHess v3.4 - Correctif critique HTTP 500/502/503/504 (eviction pool Keep-Alive, retry HTTP/1.1 propre, backoff+jitter et conservation Interrupted), discrimination PerIpCapped (reduction auto a 2-4 workers), bascule Extraire a la fin a chaud sur archives en cours, Circuit Breaker etendu au Wi-Fi, Mode Jeu Delestage Ethernet 0 pct et tuning TCP 2-4 Mo sur steam-relay.",
+  "sha256": "fdf33492134aaa6a1d937427b165e0a5372e810a30604406e9753b0002e6df0d",
+  "signature": "Dx1aksxgVJPqshzCx85i4CDxI3DtS6LqGn7DEzKF3kTB0fQscP7Hl83W3maLzd8Hf26K2e+D759WuQ0TGzq7Cw==",
+  "url": "https://github.com/Sm16-ai/ethernhess-releases/releases/download/v3.4/EthernHess-Setup.exe",
+  "version": "3.4.0"
 }
